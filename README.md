@@ -25,7 +25,7 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=eduabranco&theme=dark&show_icons=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
+<!--<img height="165" src="https://github-readme-stats.vercel.app/api?username=eduabranco&theme=dark&show_icons=true&include_all_commits=true&count_private=true" alt="GitHub stats" />-->
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eduabranco&theme=dark&layout=compact&langs_count=6" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com/?user=eduabranco&theme=dark" alt="GitHub streak" />
